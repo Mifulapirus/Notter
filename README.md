@@ -2,6 +2,8 @@
 
 Audio Transcription Manager with AI-powered speaker diarization and local LLM interaction.
 
+🔗 **Project page:** https://thehomelab.dev/projects/notter
+
 ## Features
 
 - 🎵 **Audio Transcription** - GPU-accelerated transcription with OpenAI Whisper
